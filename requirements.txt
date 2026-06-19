@@ -1,0 +1,9 @@
+flask
+imageio-ffmpeg
+moviepy
+numpy
+opencv-python
+pillow
+pythainlp
+requests
+yt-dlp
